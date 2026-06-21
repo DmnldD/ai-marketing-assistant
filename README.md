@@ -36,6 +36,14 @@ It filters non-marketing queries and supports image uploads for more context-awa
 3. Run:
    streamlit run app.py
 
+##API Key setup
+This project requires a Google Gemini API key.
+
+1. Create a `.env` file in the root folder
+2. Add your key like this:
+
+API_KEY=your_api_key_here
+
 ## Use Case
 This tool demonstrates how AI can be used to automate marketing-related queries and content generation.
 
