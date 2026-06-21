@@ -37,6 +37,7 @@ It filters non-marketing queries and supports image uploads for more context-awa
    streamlit run app.py
 
 ##API Key setup
+
 This project requires a Google Gemini API key.
 
 1. Create a `.env` file in the root folder
